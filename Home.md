@@ -1,7 +1,8 @@
-# NAUTILUS STUDIOS
+# Nautilus Studios Project II
+## Nautilus Studios
 _Insert NautilusStudios' Logo_
 
-# _GAME NAME_
+## _GameName_
 _Insert Game Logo_
 
 ## Team Members
@@ -36,20 +37,20 @@ Alejandro Giralt Silván
 * Github: [zapper163](https://github.com/zapper163)
 
 ## Index
-1. [Home](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki)
+1 - [Home](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki)
 
-2. [Game Design Document (GDD)]()
+2 - [Game Design Document (GDD)]()
 
-3. [Tech Design Document (TDD)]()
+3 - [Tech Design Document (TDD)]()
 
-4. [Production Plan]()
+4 - [Production Plan]()
 
-5. [GUI Design Document]()
+5 - [GUI Design Document]()
 
-6. [Art Bible]()
+6 - [Art Bible]()
 
-7. [Audio Bible]()
+7 - [Audio Bible]()
 
-8. [QA Workflow]()
+8 - [QA Workflow]()
 
-9. [External Links]()
+9 - [External Links]()
