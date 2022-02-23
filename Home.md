@@ -13,27 +13,27 @@ David Boces
 * Github: [VoZeS](https://github.com/VoZeS)
 
 Erik Martín Garzón
-* Audio/Code
+* Audio & Code
 * Github: [Eriik1212](https://github.com/eriik1212)
 
 Juan de Dios García Salguero
-* Audio/Art
+* Art & Code
 * Github: [JuanDeDiosGarcia](https://github.com/JuanDeDiosGarcia) 
 
 Adrián Martín Murillo
-* Audio
+* Design & Art
 * Github: [Astrorey776](https://github.com/Astrorey776)
 
 Luis Fernández Díaz
-* Art
+* UI & Audio
 * Github: [Ludef26](https://github.com/Ludef26)
 
-Ruben Ayora Alcañiz
-* Code
+Rubén Ayora Alcañiz
+* Code & Design
 * Github: [RubokiReuchi](https://github.com/RubokiReuchi)
 
 Alejandro Giralt Silván
-* UI
+* UI & Code
 * Github: [zapper163](https://github.com/zapper163)
 
 ## Index
