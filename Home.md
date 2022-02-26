@@ -5,7 +5,7 @@ _Insert NautilusStudios' Logo_
 ## _GameName_
 _Insert Game Logo_
 
-_GameName_ is a medieval videogame RPG with Turn-Based-Combat, set in the witch hunt period. In this game, you will revenge the death of Fernan's, the Wizard, family, with the help of his friends: Gera, the Healer; Asteriol, the Giant; and Igol, the Astute. Together, they will kill Theseion, the Templar's lider to end with their power.
+_GameName_ is a medieval videogame RPG with Turn-Based-Combat, set in the witch hunt period. In this game, you will revenge the death of Fernan's, the Wizard, family, with the help of his friends: Gera, the Healer; Asteriol, the Giant; and Igol, the Astute. Together, they will kill Theseion, the Templar's lider, and end with hisfearsome command, or at least they will try...
 
 ## Team Members
 _Insert Team Photo_
