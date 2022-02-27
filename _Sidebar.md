@@ -12,6 +12,6 @@
 
 ### 7 - [Audio Bible]()
 
-### 8 - [QA Workflow]()
+### 8 - [QA Plan](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/QA-Plan)
 
 ### 9 - [External Links]()
