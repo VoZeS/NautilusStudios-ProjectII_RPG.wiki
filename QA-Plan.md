@@ -17,3 +17,45 @@ Once we overcome the Pre-Production phase, we enter to Production. In this stage
 During _Pre-Production_, there is plenty of time to work on all documents and tasks, so our MDP is less strict. Of course, we have a due date, and all work have to be done for that date, but each members is free to follow their own schedules. Even so, weekly meetings are done to control all members work.
 
 During _Production_, it changes. Tasks are more and more demanding, so our team follows a weekly sprint calendar, managed with [HacknPlan](https://hacknplan.com/). Our "weeks" start and finish on Friday, when our meetings are carried out. We meet every Friday at 11.00h, so by Thursday night all sprints should be done, so that at the meeting we could discuss about them. After all members talked about their apportations that week and once the meeting is finished, QA members should begin their testing. Once they finish, they will inform the other members of the team about the bugs, crashes and glitches they found, so it can be fixed. For that, our team will have all weekend to fix all problems of our game, if there is anyone. If not, or if is a minor bug that can be fixed quickly, the weekend will be used for working on the next sprints, so tasks could be delivered succesfully in time.
+
+# Bugs Report
+## Step 1: QA Testing
+All errors that might be in our game should be detected in QA Testing sessions. This sessions will take place all Friday after the Team Meating in order to test all new mechanics and code incorporations. So, if a bug is found, is needed to be reported.
+
+## Step 2: Bug Report
+### Github Issues
+Our QA Team will report any bug, crash or glitch using [Github Issues](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/issues).
+This github section allows us to report bugs easily. For that, though, we might use a Bug Report Template in order to avoid chaotic explanation and to be clearer.
+
+### Bug Report Template
+**Title:** Short and clear description of the bug. Few words as possible.
+
+**Step By Step:** Reproduce _step by step_, as descriptive as possible, the actions that take to the bug.
+
+**Expected Behaviour:** State what is _supposed_ to happen in the game.
+
+**Real Behaviour:** State what _really_ happens in the game.
+
+**Frequency:** State how often does the bug occur.
+  * Always
+  * High
+  * Medium
+  * Low
+
+**Priority:**
+  * Urgent
+  * High
+  * Medium
+  * Low
+
+**Version:** Version of the game the bug occurs.
+
+### Labels
+Labels are simple tags to be putted on every bug report to easily recognise which type of it is.
+
+**Types:**
+
+![Bug Report Labels](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/bug_reports_labels.png)
+
+## Step 3: Bug Fixing
+If the bug encountered is small and it can be fixed easily, it should be done quickly and start working on the remaining features of the game once fixed. Otherwise, if the bug is big, programmers will have three days to work on that (Friday-Saturday-Sunday). It should not take more than that to fix the bug. However, if that situation occurs, only the specialist in that land should focus on the bug. The other members will continue working on the project.
