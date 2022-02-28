@@ -50,6 +50,7 @@ This github section allows us to report bugs easily. For that, though, we might 
 
 **Version:** Version of the game the bug occurs.
 
+![Bug Report Template](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/bug_reports_template.png)
 ### Labels
 Labels are simple tags to be putted on every bug report to easily recognise which type of it is.
 
