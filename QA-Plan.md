@@ -60,3 +60,34 @@ Labels are simple tags to be putted on every bug report to easily recognise whic
 
 ## Step 3: Bug Fixing
 If the bug encountered is small and it can be fixed easily, it should be done quickly and start working on the remaining features of the game once fixed. Otherwise, if the bug is big, programmers will have three days to work on that (Friday-Saturday-Sunday). It should not take more than that to fix the bug. However, if that situation occurs, only the specialist in that land should focus on the bug. The other members will continue working on the project.
+
+# Process for Quality Testing
+## Internal QA
+Our QA Team have weekly meetings for playtesting. Every Friday, after the Team Meeting, will begin the play test, in order to check all new mechanics implemented during all week and find posible bugs. This QA Team is formed by 3 members: the QA Manager and two QA Testers, all three members of [Nautilus Studios](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki). Although QA Testing Sessions will have varaible duration (depending on the implementations added during the week) it should take around 30 minutes to take the test.
+
+## External QA
+Due to the fact that we are a small team, external QA Sessions will be exclusive for special occasions, such as the deliver of the Alpha, the Beta and the final game versions to ensure the player is playing the way he should do and find new bugs. For these, our team will turn to friends which have some videogame expirience (or not) to play the game.
+
+### QA Test
+All external QA Tests will be supervised by a QA Internal Member, and will follow the following structure:
+1. **Presentation** (2 min)
+
+2. **Pre game questions** _(5 min)_
+
+* Which is their favourite genre?
+* Do they like or play RPG videogames?
+
+3. **Core playtest** _(20 min)_
+
+* Thinking aloud method will be the one used (the tester speaks what they think while playing the game).
+* The tester is observed by the test holder.
+* The test holder will have minimum (or none, is possible) interaction with the tester.
+* Test holder takes notes.
+
+4. **Post game questionnaire** _(10min)_
+
+* What the tester thinks about the game?
+* What they would improve about the game?
+* What they would keep?
+
+5. **Thanks and send off** _(2min)_
