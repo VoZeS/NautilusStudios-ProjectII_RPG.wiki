@@ -1,0 +1,32 @@
+### Introduction
+This is the Tech Desing Document for Imperial Fall. We will develop this project using C++ and SDL
+
+### Technical goals
+- RPG game with isometric view and turn  based combat.
+- Diferent characters, all managed by the player and with the same camera.
+- Skill tree
+
+### Technical risks
+- Dificulties with the collisions (using Box2D and Tiled)
+- Problems related with the turn system implementation
+- Errors caused by memory leaks
+
+### Code style guidelines
+- Naming rules: Every #define must be in capital letters: #define MAX_HP 300
+
+- File Names: Every game-related file must be named using capitals and underscores instead of periods or spaces or slashes: asset_plant
+
+### External libraries
+- SDL for graphics
+- Box2D for collisions
+
+### External Tools
+- Photoshop: Version 
+- ToonBoom: Version
+- Tiled: Version
+
+### Performance budgets
+The game runs at 60 frames per second.
+
+### Delivery platform and requirements
+PC, with mouse and keyboard or gamepad.
