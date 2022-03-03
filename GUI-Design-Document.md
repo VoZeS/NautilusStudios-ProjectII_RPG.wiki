@@ -26,3 +26,23 @@ Our pause menu is simple and easy to undestand. This one shows four options:
 * Return to menu: return to title screen, that accion save the game automaticly.
 
 ![Pause Menu](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/pause_design.png)
+
+The workflow of the pause menu is the same of the main menu.
+
+It's important to say that while in combat the pause menu only have the resume option, prohibiting the player to skip the battle.
+
+# Similar UI
+
+To design our user interface we follow different ideas of other games.
+
+* Reference of in combat hud FFVII (original one). We made a simple and clear combat interface to make much easier for new players to be introduced in turn-based games.
+
+![FF7](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/ff7_reference.png)
+
+* Reference for inventory interface Dark Souls. A system that allows you to buff your basic stats by simply adding a few items. That allow the player to create a custom build and make the game replayable.
+
+![DS](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/ds_reference.png)
+
+* Reference of main menu Soma. As all our menus is simple and minimalistic, to not charge the player with lots of imformation.
+
+![Soma](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/soma_reference.png)
