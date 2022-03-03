@@ -1,3 +1,5 @@
+_*This document must be updated with new features and code organization_
+
 ### Introduction
 This is the Tech Desing Document for Imperial Fall. We will develop this project using C++ and SDL
 
