@@ -47,7 +47,7 @@ Alejandro Giralt Silván
 
 4 - [Production Plan]()
 
-5 - [GUI Design Document]()
+5 - [GUI Design Document](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/GUI-Design-Document)
 
 6 - [Art Bible]()
 
