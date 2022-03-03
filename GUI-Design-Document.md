@@ -1,5 +1,5 @@
 # General idea
-in progress in progress in progress in progress in progress
+The objective of the UI in this game is make a clear and intuitive HUD to make easy for player to follow the important areas of the game.
 
 # Main Menu
  
