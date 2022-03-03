@@ -61,6 +61,7 @@ Labels are simple tags to be putted on every bug report to easily recognise whic
 ## Step 3: Bug Fixing
 If the bug encountered is small and it can be fixed easily, it should be done quickly and start working on the remaining features of the game once fixed. Otherwise, if the bug is big, programmers will have three days to work on that (Friday-Saturday-Sunday). It should not take more than that to fix the bug. However, if that situation occurs, only the specialist in that land should focus on the bug. The other members will continue working on the project.
 
+![QA Workflow](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/qa_workflow.png)
 # Process for Quality Testing
 ## Internal QA
 Our QA Team have weekly meetings for playtesting. Every Friday, after the Team Meeting, will begin the play test, in order to check all new mechanics implemented during all week and find posible bugs. This QA Team is formed by 3 members: the QA Manager and two QA Testers, all three members of [Nautilus Studios](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki). Although QA Testing Sessions will have varaible duration (depending on the implementations added during the week) it should take around 30 minutes to take the test.
