@@ -2,10 +2,12 @@
 The objective of the UI in this game is make a clear and intuitive HUD to make easy for player to follow the important areas of the game.
 
 # Main Menu
+There are only four options in the main menu, but "play" and "settings" will have another menu inside to be mor organaiced and accesible. 
+
+![Menu Screen](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/main_menu_design.png)
  
- 
- 
-![Menu Screen](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/main_menu_workflow.png)
+![Menu Workflow](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/main_menu_workflow.png)
+* that image shows the menus and submenus of main screen.
  
  
 # HUD
