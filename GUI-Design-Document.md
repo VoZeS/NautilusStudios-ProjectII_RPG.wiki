@@ -32,6 +32,7 @@ Our pause menu is simple and easy to undestand. This one shows four options:
 * Return to menu: return to title screen, that accion save the game automaticly.
  
 ![Pause Menu](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/pause_design.png)
+* the pause menu will be displayed in the middle of the screen.
  
 The workflow of the pause menu is the same of the main menu.
 It's important to say that while in combat the pause menu only have the resume option, prohibiting the player to skip the battle.
