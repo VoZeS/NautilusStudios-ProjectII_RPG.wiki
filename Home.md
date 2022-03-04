@@ -45,7 +45,7 @@ Alejandro Giralt Silván
 
 3 - [Tech Design Document (TDD)](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Tech-Design-Document)
 
-4 - [Production Plan]()
+4 - [Production Plan](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan)
 
 5 - [GUI Design Document](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/GUI-Design-Document)
 
