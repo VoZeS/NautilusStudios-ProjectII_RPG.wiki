@@ -90,7 +90,7 @@ After analyzing the releases and milestones, we used the Gantt chart to organize
 
 For a successful exit of the game, we prepare for the worst, looking for solutions before they happen, for this, we make a list of future problems, probability of the same, at what level would affect the project and seek solutions to these problems.
 
-(photo)
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Risk%20and%20contingency%20list.PNG)
 
 
 
