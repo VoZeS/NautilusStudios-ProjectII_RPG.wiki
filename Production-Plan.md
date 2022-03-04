@@ -1,5 +1,3 @@
-# PRODUCTION PLAN
-
 
 ## Index
 
