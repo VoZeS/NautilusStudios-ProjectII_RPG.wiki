@@ -7,7 +7,7 @@
 ### Imperial Fall's launch plan.
 It will consist of 4 major releases, which will be divided into small milestones for a cleaner and more comfortable work.
 
-(photo)
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/CALENDAR-v1.png)
 
 ## Milestones
 Milestones of major updates:
