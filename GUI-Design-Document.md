@@ -7,7 +7,7 @@ There are only four options in the main menu, but "play" and "settings" will hav
 ![Menu Screen](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/main_menu_design.png)
  
 ![Menu Workflow](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/main_menu_workflow.png)
-* that image shows the menus and submenus of main screen.
+* that image shows the menus and submenus workflow of main screen.
  
  
 # HUD
