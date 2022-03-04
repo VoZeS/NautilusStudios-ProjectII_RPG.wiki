@@ -1,7 +1,6 @@
 # Nautilus Studios Project II
 ## Nautilus Studios
-![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/LOGO%20JUEGO.png)
-
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/LOGO.png)
 ## Imperial Fall
 _Insert Game Logo_
 
