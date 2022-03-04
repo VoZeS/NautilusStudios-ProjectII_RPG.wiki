@@ -1,59 +1,106 @@
-# Nautilus Studios Project II
-## Nautilus Studios
 
-![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/LOGO-1.png)
+# PRODUCTION PLAN
 
-## Imperial Fall
-_Insert Game Logo_
-
-_Imperial Fall_ is a medieval videogame RPG with Turn-Based-Combat, set in the witch hunt period. In this game, you will revenge the death of Fernan's, the Wizard, family, with the help of his friends: Gera, the Healer; Asteriol, the Giant; and Igol, the Astute. Together, they will kill Theseion, the Templar's lider, and end with his fearsome command. Or at least they will try...
-
-## Team Members
-_Insert Team Photo_
-
-David Boces
-* Team Lead & QA
-* Github: [VoZeS](https://github.com/VoZeS)
-
-Erik Martín Garzón
-* Audio & Code
-* Github: [Eriik1212](https://github.com/eriik1212)
-
-Juan de Dios García Salguero
-* Art & Code
-* Github: [JuanDeDiosGarcia](https://github.com/JuanDeDiosGarcia) 
-
-Adrián Martín Murillo
-* Design & Art
-* Github: [Astrorey776](https://github.com/Astrorey776)
-
-Luis Fernández Díaz
-* UI & Audio
-* Github: [Ludef26](https://github.com/Ludef26)
-
-Rubén Ayora Alcañiz
-* Code & Design
-* Github: [RubokiReuchi](https://github.com/RubokiReuchi)
-
-Alejandro Giralt Silván
-* UI & Code
-* Github: [zapper163](https://github.com/zapper163)
 
 ## Index
-1 - [Home](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki)
 
-2 - [Game Design Document (GDD)]()
 
-3 - [Tech Design Document (TDD)](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Tech-Design-Document)
+## General Calendar
 
-4 - [Production Plan]()
+### Imperial Fall's launch plan.
+It will consist of 4 major releases, which will be divided into small milestones for a cleaner and more comfortable work.
 
-5 - [GUI Design Document](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/GUI-Design-Document)
+(photo)
 
-6 - [Art Bible]()
+## Milestones
+Milestones of major updates:
 
-7 - [Audio Bible](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible)
+### Concept Discovery (March 14)
 
-8 - [QA Plan](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/QA-Plan)
+-Game Design Document
 
-9 - [External Links]()
+-UI Document
+
+-Art and Audio Bible
+
+-Tech Design Document
+
+-QA Plan
+
+-Production Plan
+
+
+### Vertical Slice (April 20)
+
+ -Sprites/Animations
+
+ -Player Movement and Abilities
+
+ -Random Map Implementation
+
+ -Portals
+
+ -Basic UI
+
+ -Battle System
+
+ -Win/Loss Condition
+
+
+### Alpha (May 16)
+
+-All Map Designs
+
+-UI Complete
+
+-Everything Functionable
+
+-Boss and Rest of Characters
+
+
+### Gold (June 6-15 )
+
+-Fix Final Bugs
+
+-Polish and Complete Game
+
+-Website
+
+-Trailer
+
+-Gameplay
+
+-Spreadsheet
+
+
+## Sprints
+
+We want to create a game that pleases all our users, for this, Nautilus Games has a series of weekly meetings to organize and talk about the state of the game.
+
+In these meetings we decide what work each member of the team will have according to the milestones ahead of us and thus have a more sustainable and careful work.
+
+(photo)
+
+
+## Gantt chart
+
+After analyzing the releases and milestones, we used the Gantt chart to organize the team and decide when we should start each milestone of the project. It is subject to change as the project progresses.
+
+(photo)
+
+
+## Risk and Contingency List
+
+For a successful exit of the game, we prepare for the worst, looking for solutions before they happen, for this, we make a list of future problems, probability of the same, at what level would affect the project and seek solutions to these problems.
+
+(photo)
+
+
+
+## Budget
+
+(calculo)
+
+(photo)
+
+
