@@ -1,34 +1,107 @@
-_*This document must be updated with new features and code organization_
 
-### Introduction
-This is the Tech Desing Document for Imperial Fall. We will develop this project using C++ and SDL
 
-### Technical goals
-- RPG game with isometric view and turn  based combat.
-- Diferent characters, all managed by the player and with the same camera.
-- Skill tree
+# PRODUCTION PLAN
 
-### Technical risks
-- Dificulties with the collisions (using Box2D and Tiled)
-- Problems related with the turn system implementation
-- Errors caused by memory leaks
 
-### Code style guidelines
-- Naming rules: Every #define must be in capital letters: #define MAX_HP 300
+## Index
 
-- File Names: Every game-related file must be named using capitals and underscores instead of periods or spaces or slashes: asset_plant
 
-### External libraries
-- SDL for graphics
-- Box2D for collisions
+## General Calendar
 
-### External Tools
-- Photoshop: Version 
-- ToonBoom: Version
-- Tiled: Version
+### Imperial Fall's launch plan.
+It will consist of 4 major releases, which will be divided into small milestones for a cleaner and more comfortable work.
 
-### Performance budgets
-The game runs at 60 frames per second.
+(photo)
 
-### Delivery platform and requirements
-PC, with mouse and keyboard or gamepad.
+## Milestones
+Milestones of major updates:
+
+### Concept Discovery (March 14)
+
+-Game Design Document
+
+-UI Document
+
+-Art and Audio Bible
+
+-Tech Design Document
+
+-QA Plan
+
+-Production Plan
+
+
+### Vertical Slice (April 20)
+
+ -Sprites/Animations
+
+ -Player Movement and Abilities
+
+ -Random Map Implementation
+
+ -Portals
+
+ -Basic UI
+
+ -Battle System
+
+ -Win/Loss Condition
+
+
+### Alpha (May 16)
+
+-All Map Designs
+
+-UI Complete
+
+-Everything Functionable
+
+-Boss and Rest of Characters
+
+
+### Gold (June 6-15 )
+
+-Fix Final Bugs
+
+-Polish and Complete Game
+
+-Website
+
+-Trailer
+
+-Gameplay
+
+-Spreadsheet
+
+
+## Sprints
+
+We want to create a game that pleases all our users, for this, Nautilus Games has a series of weekly meetings to organize and talk about the state of the game.
+
+In these meetings we decide what work each member of the team will have according to the milestones ahead of us and thus have a more sustainable and careful work.
+
+(photo)
+
+
+## Gantt chart
+
+After analyzing the releases and milestones, we used the Gantt chart to organize the team and decide when we should start each milestone of the project. It is subject to change as the project progresses.
+
+(photo)
+
+
+## Risk and Contingency List
+
+For a successful exit of the game, we prepare for the worst, looking for solutions before they happen, for this, we make a list of future problems, probability of the same, at what level would affect the project and seek solutions to these problems.
+
+(photo)
+
+
+
+## Budget
+
+(calculo)
+
+(photo)
+
+
