@@ -78,7 +78,7 @@ In these meetings we decide what work each member of the team will have accordin
 
 We want to create a game that pleases all our users, for this, Nautilus Games has a series of weekly meetings to organize and talk about the state of the game.
 
-In these meetings we decide what work each member of the team will have according to the milestones ahead of us and thus have a more sustainable and careful work.
+To better organize all the milestones to accomplish, we use an App called Hackn Plan. Thanks to it, we can assign tasks, time and for when we want a milestone ready as more fluidity and simplicity.
 
 
 (photo hackn plan)
