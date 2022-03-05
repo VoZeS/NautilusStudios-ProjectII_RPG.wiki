@@ -81,7 +81,7 @@ We want to create a game that pleases all our users, for this, Nautilus Games ha
 To better organize all the milestones to accomplish, we use an App called Hackn Plan. Thanks to it, we can assign tasks, time and for when we want a milestone ready as more fluidity and simplicity.
 
 
-(photo hackn plan)
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/HacknPlan.PNG)
 
 
 ## Gantt chart
@@ -101,8 +101,5 @@ For a successful exit of the game, we prepare for the worst, looking for solutio
 
 ## Budget
 
-(calculo)
-
-(photo)
-
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Budget.PNG)
 
