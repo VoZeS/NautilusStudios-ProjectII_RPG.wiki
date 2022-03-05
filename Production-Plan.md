@@ -12,6 +12,7 @@ It will consist of 4 major releases, which will be divided into small milestones
 ## Milestones
 Milestones of major updates:
 
+
 ### Concept Discovery (March 14)
 
 -Game Design Document
@@ -33,6 +34,8 @@ Milestones of major updates:
 -Anim Logo
 
 
+***
+
 ### Vertical Slice (April 20)
 
  -Sprites/Animations
@@ -50,6 +53,8 @@ Milestones of major updates:
  -Win/Loss Condition
 
 
+***
+
 ### Alpha (May 16)
 
 -All Map Designs
@@ -60,6 +65,8 @@ Milestones of major updates:
 
 -Boss and Rest of Characters
 
+
+***
 
 ### Gold (June 6-15 )
 
