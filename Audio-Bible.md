@@ -29,10 +29,16 @@ Boss Theme -
 * Replaces the combat music when the player fights the boss.
 
 Credits Theme -
-
-
+* It will sound when the credits are selected. 
 
 ## Units
-## Sounds
+
+All units will have sounds when moving, spawning and attacking, whether friendly or enemy. Also, controllable characters will have custom sounds when they perform a special attack/skill.
+
 ## Dialogue
+
+When a dialog opens, there will be a sound as the letters appear, and another sound when the dialog closes.
+
 # Technical Guidelines
+
+The audio file formats that we will use will be .wav or .ogg depending on whether they are sound effects or music. The main program that we will use in the case of retouching some audio will be Audacity.
