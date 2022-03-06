@@ -42,12 +42,6 @@ Milestones of major updates:
 
 -Production Plan
 
--Logo
-
--Logo Game
-
--Anim Logo
-
 
 
 ***
