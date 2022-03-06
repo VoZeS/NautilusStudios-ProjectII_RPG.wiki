@@ -13,6 +13,11 @@ Our reference in terms of audio is based above all on games like Final Fantasy i
 
 # Implementation
 
+* **Layer 0:** Here we will introduce all the background music, as well as the menu, gameplay, combat and credits.
+* **Layer 1:**
+* **Layer 2:**
+* **Layer 3:**
+* **Layer 4:** 
 # Samples
 ## Music
 
