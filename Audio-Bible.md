@@ -17,7 +17,7 @@ Our reference in terms of audio is based above all on games like Final Fantasy i
 * **Layer 1:**
 * **Layer 2:**
 * **Layer 3:**
-* **Layer 4:** 
+
 # Samples
 ## Music
 
