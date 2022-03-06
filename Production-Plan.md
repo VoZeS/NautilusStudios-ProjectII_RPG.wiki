@@ -101,8 +101,7 @@ To better organize all the milestones to accomplish, we use an App called Hackn 
 
 After analyzing the releases and milestones, we used the Gantt chart to organize the team and decide when we should start each milestone of the project. It is subject to change as the project progresses.
 
-(photo)
-
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Gantt%20Chard.PNG)
 
 ## Risk and Contingency List
 
