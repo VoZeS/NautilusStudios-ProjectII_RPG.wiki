@@ -18,12 +18,16 @@ Our reference in terms of audio is based above all on games like Final Fantasy i
 
 Menu theme -
 * It will sound while the player navigates through the menu.
+
 Gameplay Theme - 
 * Replace the menu music when the player starts playing.
+
 Combat theme -
 * Will sound when the player enters combat.
+
 Boss Theme -
 * Replaces the combat music when the player fights the boss.
+
 Credits Theme -
 
 
