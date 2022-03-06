@@ -1,6 +1,19 @@
 
 ## Index
 
+[General Calendar](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#general-calendar)
+
+[Milestones]( https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#milestones)
+
+[Sprints](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#sprints)
+
+[Gantt Chart](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#gantt-chart)
+
+[Risk & Contingency List](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#risk-and-contingency-list)
+
+[Budget](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#budget)
+
+[<<Return Home](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki)
 
 ## General Calendar
 
@@ -8,6 +21,8 @@
 It will consist of 4 major releases, which will be divided into small milestones for a cleaner and more comfortable work.
 
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/CALENDAR-v1.png)
+
+[↑Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
 
 ## Milestones
 Milestones of major updates:
@@ -34,6 +49,7 @@ Milestones of major updates:
 -Anim Logo
 
 
+
 ***
 
 ### Vertical Slice (April 20)
@@ -53,6 +69,7 @@ Milestones of major updates:
  -Win/Loss Condition
 
 
+
 ***
 
 ### Alpha (May 16)
@@ -64,6 +81,8 @@ Milestones of major updates:
 -Everything Functionable
 
 -Boss and Rest of Characters
+
+
 
 
 ***
@@ -82,6 +101,8 @@ Milestones of major updates:
 
 -Spreadsheet
 
+[↑Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
+
 
 ## Sprints
 
@@ -96,6 +117,8 @@ To better organize all the milestones to accomplish, we use an App called Hackn 
 
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/HacknPlan.PNG)
 
+[↑Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
+
 
 ## Gantt chart
 
@@ -103,15 +126,21 @@ After analyzing the releases and milestones, we used the Gantt chart to organize
 
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Gantt%20Chard.PNG)
 
+[Gantt Chart ](https://docs.google.com/spreadsheets/d/1Pu8pTVXiUshrmEmHiyzIsrRqqLQ9DWk8wojN0t2E_G0/edit?usp=sharing)
+
+[↑Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
+
 ## Risk and Contingency List
 
 For a successful exit of the game, we prepare for the worst, looking for solutions before they happen, for this, we make a list of future problems, probability of the same, at what level would affect the project and seek solutions to these problems.
 
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Risk%20and%20contingency%20list.PNG)
 
-
+[↑Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
 
 ## Budget
 
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Budget.PNG)
 
+
+[↑Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
