@@ -1,4 +1,4 @@
-_*This document must be updated with new features and code organization_
+*This document must be updated with new features and code organization_
 
 ### Introduction
 This is the Tech Desing Document for Imperial Fall. We will develop this project using C++ and SDL
@@ -7,6 +7,8 @@ This is the Tech Desing Document for Imperial Fall. We will develop this project
 - RPG game with isometric view and turn  based combat.
 - Diferent characters, all managed by the player and with the same camera.
 - Skill tree
+
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/pokemon_reference.png)
 
 ### Technical risks
 - Dificulties with the collisions (using Box2D and Tiled)
