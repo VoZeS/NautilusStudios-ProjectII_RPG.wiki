@@ -51,8 +51,6 @@ Alejandro Giralt Silván
 
 6 - [Art Bible]()
 
-7 - [Audio Bible]()
+7 - [Audio Bible](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible)
 
 8 - [QA Plan](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/QA-Plan)
-
-9 - [External Links]()
