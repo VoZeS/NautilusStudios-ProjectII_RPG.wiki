@@ -9,7 +9,7 @@
    * [Risk & Contingency List](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#risk-and-contingency-list)
    * [Budget](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#budget)
 
-[<<Return Home](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki)
+[<< Return Home](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki)
 
 ## General Calendar
 
@@ -18,7 +18,7 @@ It will consist of 4 major releases, which will be divided into small milestones
 
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/CALENDAR-v1.png)
 
-[↑Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
+[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
 
 ## Milestones
 Milestones of major updates:
@@ -91,7 +91,7 @@ Milestones of major updates:
 
 -Spreadsheet
 
-[↑Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
+[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
 
 
 ## Sprints
@@ -107,7 +107,7 @@ To better organize all the milestones to accomplish, we use an App called Hackn 
 
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/HacknPlan.PNG)
 
-[↑Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
+[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
 
 
 ## Gantt chart
@@ -126,11 +126,11 @@ For a successful exit of the game, we prepare for the worst, looking for solutio
 
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Risk%20and%20contingency%20list.PNG)
 
-[↑Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
+[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
 
 ## Budget
 
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Budget.PNG)
 
 
-[↑Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
+[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
