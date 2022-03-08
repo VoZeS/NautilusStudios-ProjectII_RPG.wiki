@@ -1,17 +1,19 @@
 
 ## Index
 
-[General Calendar](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#general-calendar)
+* [Production Plan](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan)
 
-[Milestones]( https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#milestones)
+   * [General Calendar](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#general-calendar)
 
-[Sprints](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#sprints)
+   * [Milestones]( https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#milestones)
 
-[Gantt Chart](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#gantt-chart)
+   * [Sprints](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#sprints)
 
-[Risk & Contingency List](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#risk-and-contingency-list)
+   * [Gantt Chart](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#gantt-chart)
 
-[Budget](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#budget)
+   * [Risk & Contingency List](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#risk-and-contingency-list)
+
+   * [Budget](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#budget)
 
 [<<Return Home](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki)
 
