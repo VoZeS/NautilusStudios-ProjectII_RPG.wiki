@@ -1,5 +1,7 @@
 # Index
-* [Game's Concept](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#games-concept)
+* [Game Design Document](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document)
+   * [Game's Concept](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#games-concept)
+   * [Story Overview](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#story-overview)
 
 # Game's Concept
 _Imperial Fall_ is a RPG videogame setted in the witch hunt period. Navegate in an open-world controlling 4 friends in search of revenge, battle against templars and dragons by a Turn-Based-Combat and use all type of different habilities unlocked while progressing in the videogame during its 15-30 min of duration.
@@ -12,6 +14,8 @@ The protagonists should defeat two of Theseion's best warriors to locate him. Th
 Once Fernan, Gera, Asteriol and Igol find Theseion and finish him, their vengeance is satisfied. But a what cost. Renato shows in front of them, ephorious for their success. Although they all wanted the same thing (Theseion's death), they had different purpose. Renato, at that moment known as Theseion's brother, wanted his throne and power a long time ago, but he was not powerfull enough. He used the protagonists anger to overthrow his brother and rule above anyone. Realising their power, he locked they down and nullify all their habilities. 
 
 Nowadays, Renato is known as the most furious templar leader the world has ever known. 
+
+## Structure
 
 * **Introduction:** With _cutscenes_, it is explained Fernan's family death, the recruit of his friends and how they meet Renato.
 
