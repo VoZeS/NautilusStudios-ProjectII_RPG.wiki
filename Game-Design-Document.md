@@ -4,6 +4,8 @@
    * [Story Overview](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#story-overview)
       * [Structure](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#structure)
 
+[<< Return Home](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki)
+
 # Game's Concept
 _Imperial Fall_ is a RPG videogame setted in the witch hunt period. Navegate in an open-world controlling 4 friends in search of revenge, battle against templars and dragons by a Turn-Based-Combat and use all type of different habilities unlocked while progressing in the videogame during its 15-30 min of duration.
 
