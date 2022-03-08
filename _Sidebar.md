@@ -1,6 +1,6 @@
 ### 1 - [Home](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki)
 
-### 2 - [Game Design Document (GDD)]()
+### 2 - [Game Design Document (GDD)](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document)
 
 ### 3 - [Tech Design Document (TDD)](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Tech-Design-Document)
 
