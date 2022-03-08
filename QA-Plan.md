@@ -1,3 +1,23 @@
+# Index
+* [QA Plan](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/QA-Plan)
+   * [Workflows](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/QA-Plan#workflows)
+      * [Pre-Production](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/QA-Plan#pre-production)
+      * [Production](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/QA-Plan#production)
+   * [Milestone Delivery Protocol (MDP)](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/QA-Plan#milestone-delivery-protocol-mdp)
+   * [Bugs Report](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/QA-Plan#bugs-report)
+      * [Step 1: QA Testing](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/QA-Plan#step-1-qa-testing)
+      * [Step 2: Bug Report](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/QA-Plan#step-2-bug-report)
+         * [Github Issues](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/QA-Plan#github-issues) 
+         * [Bug Report Template](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/QA-Plan#bug-report-template)
+         * [Labels](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/QA-Plan#labels)
+      * [Step 3: Bug Fixing](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/QA-Plan#step-3-bug-fixing)
+   * [Process for Quality Testing](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/QA-Plan#process-for-quality-testing)
+      * [Internal QA](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/QA-Plan#internal-qa)
+      * [External QA](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/QA-Plan#external-qa)
+         * [QA Test](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/QA-Plan#qa-test)
+
+[<< Return Home](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki)
+
 # Workflows
 ## Pre-Production
 During this stage, we distribute all tasks (Design, Audio, Art, QA, UI, Management...) needed to prepare our videogame, which includes the Game Design Document (GDD), the Tech Design Document (TDD), the Art Bible, the Audio Bible... Once these are distribute, each member (or mini-team) from each task begin to work. Although we work with free schedule, we decided to have weekly meetings leaded by the Team Lead to revise all work done and to do, so no one stays back. When previous tasks are completed, we focuse on prepare a Pitch presentation for investors.
