@@ -11,7 +11,7 @@ _This document must be updated with new features and code organization_
    * [Performance Budgets](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Tech-Design-Document#performance-budgets)
    * [Delivery Platform and Requirements](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Tech-Design-Document#delivery-platform-and-requirements)
 
-[<< Return Home](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki)ç
+[<< Return Home](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki)
 
 # Introduction
 This is the Tech Desing Document for Imperial Fall. We will develop this project using C++ and SDL
