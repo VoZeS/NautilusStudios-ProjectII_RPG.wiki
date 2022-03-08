@@ -1,7 +1,19 @@
+# Index
+* [GUI Design Document](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/GUI-Design-Document)
+   * [General Idea](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/GUI-Design-Document#general-idea)
+   * [UI Concept]()
+      * [Main Menu](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/GUI-Design-Document#main-menu)
+      * [HUD](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/GUI-Design-Document#hud)
+      * [Pause](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/GUI-Design-Document#pause)
+   * [Similar UI](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/GUI-Design-Document#similar-ui)
+
+[<< Return Home](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki)
+
 # General idea
 The objective of the UI in this game is make a clear and intuitive HUD to make easy for player to follow the important areas of the game.
 
-# Main Menu
+# UI Concept
+## Main Menu
 There are only four options in the main menu, but "play" and "settings" will have another menu inside to be mor organaiced and accesible. 
 
 ![Menu Screen](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/main_menu_design.png)
@@ -10,7 +22,7 @@ There are only four options in the main menu, but "play" and "settings" will hav
 * that image shows the menus and submenus workflow of main screen.
  
  
-# HUD
+## HUD
 * The out of combat HUD shows only the minimum and necessary information (health and mana). This is displayed with color bars in the camera left.
 
 ![Out of combat HUD](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/ingame_hud_design.png)
@@ -24,7 +36,7 @@ There are only four options in the main menu, but "play" and "settings" will hav
 ![Combat HUD](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/battle_hud_design.png)
  
  
-# Pause
+## Pause
 Our pause menu is simple and easy to undestand. This one shows four options:
 * Resume: close the pause menu.
 * Save: allow to save the game.
