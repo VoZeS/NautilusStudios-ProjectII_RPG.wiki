@@ -17,7 +17,7 @@
 _Imperial Fall_ is a RPG videogame setted in the witch hunt period. Navegate in an open-world controlling 4 friends in search of revenge, battle against templars and dragons by a Turn-Based-Combat and use all type of different habilities unlocked while progressing in the videogame during its 15-30 min of duration.
 
 # Story Overview
-As said before, our videogame is located in the witch hunt period, in the mediaval age, in 1600. That is the year when Fernan's family are burned alive by the ruling templars for witchcraft suspicion in the town's plaza. Since that moment, the wizard sweared vengeance upon the templar's lider, Theseion. But this Fernan could not accomplish this revenge alone, so he went to his friends: Gera, the Healer; Asteriol, the Giant and Igol, the Astute. These friends will be leaded by Renato, the Wise One, their mentor during their tale, who will teach them all basics to end with Theseion's power.
+As said before, our videogame is located in the witch hunt period, in the mediaval age, in 1600. That is the year when Fernan's family are burned alive by the ruling templars for witchcraft suspicion in the town's plaza. Since that moment, the sorcerer sweared vengeance upon the templar's lider, Theseion. But this Fernan could not accomplish this revenge alone, so he went to his friends: Gera, the Healer; Asteriol, the Giant and Igol, the Astute. These friends will be leaded by Renato, the Wise One, their mentor during their tale, who will teach them all basics to end with Theseion's power.
 
 The protagonists should defeat two of Theseion's best warriors to locate him. They will have to explore the town where all began, the forest where few templars threat hicks, a battle field where a parallel war has destroyed the sorounding area and a dangerous dungeon where important templars are hidden in order to reach Theseion resting in his castle.
 
@@ -58,12 +58,12 @@ Resourses are shared between the four characters as theplayer plays like a singl
 **??........Money...........¿¿** is used to buy certain objects to varius vendors or to upgrade the gear.
 
 ## Inventory
-Each character can wear helmet, chestplate, trousers and a weapon. All pieces can be upgraded or remplaced by others. Characters uses a different set of gear, so you can't switch them between characters.
+Each character can wear **helmet**, **chestplate**, **trousers **and a **weapon**. All pieces can be upgraded or remplaced by others. Characters uses a different set of gear, so you can't switch them between characters.
 
-Characters have an hability tree, were they can change their play style depending of the habilities that they choose to use in combat.
+Characters have an **hability tree**, were they can change their play style depending of the habilities that they choose to use in combat.
 
 The characters stats are calculated taking into account their base stats, the gear used and the habilities chosed.
-All characters have speed, power, health and mana.
+All characters have **speed**, **power**, **health **and **mana**.
 
 There are lots of different habilities: defensive, agresive, of control and support ones; single-target or multi-target.
 
@@ -74,18 +74,18 @@ In battle the speed is crucial to start attacking, the one with the highest spee
 ## Characters
 
 **Main:**
-- Gera, the healer
-- Fernan, the sorcerer
-- Asteriol, the giant
-- Igol, the astute
+- Gera, the Healer
+- Fernan, the Sorcerer
+- Asteriol, the Giant
+- Igol, the Astute
 
-- Renato, the hunter:
+- Renato, the Wise One
 
 **Enemies:**
-- Theseion, antagonist
-- Drake, Theseion’s dragon
-- Field Officer, MiniBoss
-- General Admiral, Mini Boss
+- Theseion (Antagonist)
+- Drake (Theseion’s dragon)
+- Field Officer (MiniBoss)
+- General Admiral (MiniBoss)
 
 ## NPC's
 
