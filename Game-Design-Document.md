@@ -59,7 +59,7 @@ Our main characters can find resourses to improve their equipment or to buy thin
 
 Resourses are shared between the four characters as theplayer plays like a single entity.
 
-**??........Money...........¿¿** is used to buy certain objects to varius vendors or to upgrade the gear.
+Gold (game currency) is used to buy certain objects to varius vendors or to upgrade the gear.
 
 ## Inventory
 Each character can wear **helmet**, **chestplate**, **trousers** and a **weapon**. All pieces can be upgraded or remplaced by others. Characters uses a different set of gear, so you can't switch them between characters.
