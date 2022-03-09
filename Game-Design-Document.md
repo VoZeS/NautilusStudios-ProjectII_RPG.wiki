@@ -34,7 +34,7 @@ The main objective of the game is to take revenge on Theseion, who caused the de
 * Mid-term objectives: become stronger and find Theseion location.
 * Long-term objectives: Challenge and beat Theseion.
 
-In order to complete all these objectives, the player will have to use the teamwork between the main characters, defeat enemies to level up and explore the entire map. **??The map will help the player orient in the world and don't get lost along the journey¿¿**.
+In order to complete all these objectives, the player will have to use the teamwork between the main characters, defeat enemies to level up and explore the entire map. **??......The map will help the player orient in the world and don't get lost along the journey..........¿¿**.
 
 ## Win/Lose Condition
 If the squad loose a combat, the game is over. But you can keep trying the battle or choose to explore to become stronger.
@@ -48,7 +48,7 @@ Our main characters can find resourses to improve their equipment or to buy thin
 
 Resourses are shared between the four characters as theplayer plays like a single entity.
 
-**Money** is used to buy certain objects to varius vendors or to upgrade the gear.
+**??........Money...........¿¿** is used to buy certain objects to varius vendors or to upgrade the gear.
 
 ## Inventory
 Each character can wear helmet, chestplate, trousers and a weapon. All pieces can be upgraded or remplaced by others. Characters uses a different set of gear, so you can't switch them between characters.
