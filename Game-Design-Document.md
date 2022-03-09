@@ -11,8 +11,8 @@
       * [Inventory](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#inventory)
       * [Combat](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#combat)
    * [Elements/Features](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#elementsfeatures)
-      *[Characters](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#characters)
-      *[NPC](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#npc-s)
+      * [Characters](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#characters)
+      * [NPC'S](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#npcs)
 
 [<< Return Home](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki)
 
