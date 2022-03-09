@@ -25,3 +25,5 @@ Nowadays, Renato is known as the most furious templar leader the world has ever 
 * **GamePlay:** The GamePlay starts in the middle of the town's square, where the previous _cutscenes_ ended. The player will go through the town, the forest, the battle field, the dungeon and Theseion's castle (in that order) in-game in order to progress and complete his objective. The player will not be able to arrive at the next area without having completed the previous one. A natural barrier will cut the way across until he can pass.
 
 * **Ending:** With _cutscenes_, it is explained the final plot-twist, where the player will know Renato's hidden intentions and how he lock down the protagonists.
+
+## Gameplay
