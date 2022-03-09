@@ -113,16 +113,16 @@ Each character will have an initial weapon, given by Renato. The player can buy 
 - Basic Staff (Fernan)
 - Basic Dagger (Igor)
 - Basic Rod (Gera)
-- Basic Sword and Basic Shield ???     
+- Basic Sword (Asteriol)     
 
 **Armor:**    
 
-Each character has an armor set composed of four?? pieces. The player can buy better armor pieces for the characters in the blacksmith shop.
+Each character has an armor set composed of three pieces. The player can buy better armor pieces for the characters in the blacksmith shop.
 
 - Helmet
 - Chestplate
 - Trousers
-- Boots ??
+
                          
 **Potions:**
 
