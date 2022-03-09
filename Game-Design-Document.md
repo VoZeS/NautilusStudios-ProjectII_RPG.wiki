@@ -5,7 +5,7 @@
       * [Structure](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#structure)
    * [Gameplay](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#gameplay)
       * [Objectives](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#objectives)
-      * [Win/Lose Condition](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#win-&-lose-condition)
+      * [Win & Lose Condition](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#win&lose-condition)
       * [Gameplay system](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#gameplay-system)
       * [Exploration](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#exploration)
       * [Inventory](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#inventory)
@@ -43,7 +43,7 @@ The main objective of the game is to take revenge on Theseion, who caused the de
 
 In order to complete all these objectives, the player will have to use the teamwork between the main characters, defeat enemies to level up and explore the entire map. **??......The map will help the player orient in the world and don't get lost along the journey..........¿¿**.
 
-## Win & Lose Condition
+## Win&Lose Condition
 If the squad loose a combat, the game is over. But you can keep trying the battle or choose to explore to become stronger.
 If Theseion falls, the win is achieved.
 
