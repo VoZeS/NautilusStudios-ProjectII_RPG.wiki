@@ -10,6 +10,9 @@
       * [Exploration](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#exploration)
       * [Inventory](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#inventory)
       * [Combat](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#combat)
+   * [Elements/Features](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#elementsfeatures)
+      *[Characters](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#characters)
+      *[NPC](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#npc-s)
 
 [<< Return Home](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki)
 
@@ -58,12 +61,12 @@ Resourses are shared between the four characters as theplayer plays like a singl
 **??........Money...........¿¿** is used to buy certain objects to varius vendors or to upgrade the gear.
 
 ## Inventory
-Each character can wear **helmet**, **chestplate**, **trousers **and a **weapon**. All pieces can be upgraded or remplaced by others. Characters uses a different set of gear, so you can't switch them between characters.
+Each character can wear **helmet**, **chestplate**, **trousers** and a **weapon**. All pieces can be upgraded or remplaced by others. Characters uses a different set of gear, so you can't switch them between characters.
 
 Characters have an **hability tree**, were they can change their play style depending of the habilities that they choose to use in combat.
 
 The characters stats are calculated taking into account their base stats, the gear used and the habilities chosed.
-All characters have **speed**, **power**, **health **and **mana**.
+All characters have **speed**, **power**, **health** and **mana**.
 
 There are lots of different habilities: defensive, agresive, of control and support ones; single-target or multi-target.
 
