@@ -45,7 +45,7 @@ Nowadays, Renato is known as the most furious templar leader the world has ever 
 
 * **Puzzles:** Break your head with mind puzzles to reach your goal.
 
-* **Hability trees:** Customize your character's habilities by earning _habilites' books_ and decide which unique hability to learn for power-up your characters.
+* **Hability trees:** Customize your character's habilities by earning _habilities' books_ and decide which unique hability to learn for power-up your characters.
 
 # Gameplay
 ## Objectives
