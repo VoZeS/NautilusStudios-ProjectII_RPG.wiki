@@ -3,6 +3,7 @@
    * [Game's Concept](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#games-concept)
    * [Story Overview](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#story-overview)
       * [Structure](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#structure)
+   * [Core Game Pillars](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#core-game-pillars)
    * [Gameplay](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#gameplay)
       * [Objectives](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#objectives)
       * [Win/Lose Condition](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#winlose-condition)
@@ -37,6 +38,15 @@ Nowadays, Renato is known as the most furious templar leader the world has ever 
 
 * **Ending:** With _cutscenes_, it is explained the final plot-twist, where the player will know Renato's hidden intentions and how he lock down the protagonists.
 
+# Core Game Pillars
+* **4 Unique Characters:** Control 4 unique characters, with distinguished weapons and stats. The Sorcerer, the Healer, the Assassin and the Tank; name a better team _--hint: you can't_.
+
+* **RPG Turn-Based-Combat:** Kill all templars with special battles with multiple combat choices.
+
+* **Puzzles:** Break your head with mind puzzles to reach your goal.
+
+* **Hability trees:** Customize your character's habilities by earning _habilites' books_ and decide which unique hability to learn for power-up your characters.
+
 # Gameplay
 ## Objectives
 The main objective of the game is to take revenge on Theseion, who caused the death of Fernan's family.
@@ -64,7 +74,7 @@ Gold (game currency) is used to buy certain objects to varius vendors or to upgr
 ## Inventory
 Each character can wear **helmet**, **chestplate**, **trousers** and a **weapon**. All pieces can be upgraded or remplaced by others. Characters uses a different set of gear, so you can't switch them between characters.
 
-Characters have an **hability tree**, were they can change their play style depending of the habilities that they choose to use in combat.
+Each character have an **hability tree**, were they can change their play style depending of the habilities that they choose to use in combat.
 
 The characters stats are calculated taking into account their base stats, the gear used and the habilities chosed.
 All characters have **speed**, **power**, **health** and **mana**.
