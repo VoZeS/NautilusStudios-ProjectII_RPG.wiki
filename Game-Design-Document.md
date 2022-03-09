@@ -13,6 +13,7 @@
    * [Elements/Features](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#elementsfeatures)
       * [Characters](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#characters)
       * [NPC'S](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#npcs)
+      * [Items](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#items)
 
 [<< Return Home](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki)
 
@@ -44,14 +45,14 @@ The main objective of the game is to take revenge on Theseion, who caused the de
 * Mid-term objectives: become stronger and find Theseion location.
 * Long-term objectives: Challenge and beat Theseion.
 
-In order to complete all these objectives, the player will have to use the teamwork between the main characters, defeat enemies to level up and explore the entire map. **??......The map will help the player orient in the world and don't get lost along the journey..........¿¿**.
+In order to complete all these objectives, the player will have to use the teamwork between the main characters, defeat enemies to level up and explore the entire map. The map will help the player orient in the world and don't get lost along the journey. Not all zones in the map will be unlocked from the beginning, but the player will unlock them while progressing in the videogame. For that, there will be natural barriers to cut off the player's flow to that particular part of the map. In addition, there will be signs and indications from the same characters (like Renato) to understand the map and know where to find any particular part of the map.
 
 ## Win/Lose Condition
 If the squad loose a combat, the game is over. But you can keep trying the battle or choose to explore to become stronger.
 If Theseion falls, the win is achieved.
 
 ## Gameplay system
-The game is based on level up and build your own style (RPG), and in exploracion(adventure).
+The game is based on level up and build your own style (RPG), and in exploracion (adventure).
 
 ## Exploration
 Our main characters can find resourses to improve their equipment or to buy things. That resourses are hidden in the map and also can be obtained by beating enemies. The game allows the player to enter in houses to seach for it. Beat powerfull enemies give better reward than others and help to grow faster, risk-reward system. The game have hidden puzzles that requires the player to use their mind.
