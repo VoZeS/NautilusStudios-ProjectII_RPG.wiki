@@ -51,9 +51,9 @@ Nowadays, Renato is known as the most furious templar leader the world has ever 
 ## Objectives
 The main objective of the game is to take revenge on Theseion, who caused the death of Fernan's family.
 
-* Shot-term objectives: explore, find usefull gear, kill a few templars.
-* Mid-term objectives: become stronger and find Theseion location.
-* Long-term objectives: Challenge and beat Theseion.
+* **Short-term objectives:** explore, find usefull gear, kill a few templars.
+* **Mid-term objectives:** become stronger and find Theseion location.
+* **Long-term objectives:** Challenge and beat Theseion.
 
 In order to complete all these objectives, the player will have to use the teamwork between the main characters, defeat enemies to level up and explore the entire map. The map will help the player orient in the world and don't get lost along the journey. Not all zones in the map will be unlocked from the beginning, but the player will unlock them while progressing in the videogame. For that, there will be natural barriers to cut off the player's flow to that particular part of the map. In addition, there will be signs and indications from the same characters (like Renato) to understand the map and know where to find any particular part of the map.
 
