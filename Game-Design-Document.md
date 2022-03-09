@@ -27,8 +27,38 @@ Nowadays, Renato is known as the most furious templar leader the world has ever 
 * **Ending:** With _cutscenes_, it is explained the final plot-twist, where the player will know Renato's hidden intentions and how he lock down the protagonists.
 
 # Gameplay
+## Objectives
 The main objective of the game is to take revenge on Theseion, who caused the death of Fernan's family.
 
 * Shot-term objectives: explore, find usefull gear, kill a few templars.
 * Mid-term objectives: become stronger and find Theseion location.
 * Long-term objectives: Challenge and beat Theseion.
+
+In order to complete all these objectives, the player will have to use the teamwork between the main characters, defeat enemies to level up and explore the entire map. **??The map will help the player orient in the world and don't get lost along the journey¿¿**.
+
+## Win/Lose Condition
+If the squad loose a combat, the game is over. But you can keep trying the battle or choose to explore to become stronger.
+If Theseion falls, the win is achieved.
+
+## Gameplay system
+The game is based on level up and build your own style (RPG), and in exploracion(adventure).
+
+## Exploration
+Our main characters can find resourses to improve their equipment or to buy things. That resourses are hidden in the map and also can be obtained by beating enemies. The game allows the player to enter in houses to seach for it. Beat powerfull enemies give better reward than others and help to grow faster, risk-reward system. The game have hidden puzzles that requires the player to use their mind.
+
+Resourses are shared between the four characters as theplayer plays like a single entity.
+
+**Money** is used to buy certain objects to varius vendors or to upgrade the gear.
+
+## Inventory
+Each character can wear helmet, chestplate, trousers and a weapon. All pieces can be upgraded or remplaced by others. Characters uses a different set of gear, so you can't switch them between characters.
+
+Characters have an hability tree, were they can change their play style depending of the habilities that they choose to use in combat.
+
+The characters stats are calculated taking into account their base stats, the gear used and the habilities chosed.
+All characters have speed, power, health and mana.
+
+There are lots of different habilities: defensive, agresive, of control and support ones; single-target or multi-target.
+
+## Combat
+In battle the speed is crucial to start attacking, the one with the highest speed will start the combat. All the skills consume mana, if the character don't have enough mana he can use his turn restoring the half of his maximum mana. If characters HP reach zero, the entity will die and can't attack again unless he was revived. The team that get rid of the enemies win the battle, in case the player is the winner he is rewarded.
