@@ -5,7 +5,7 @@
       * [Structure](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#structure)
    * [Gameplay](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#gameplay)
       * [Objectives](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#objectives)
-      * [Win and Lose Condition](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#winlose-condition)
+      * [Win/Lose Condition](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#winlose-condition)
       * [Gameplay system](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#gameplay-system)
       * [Exploration](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#exploration)
       * [Inventory](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#inventory)
