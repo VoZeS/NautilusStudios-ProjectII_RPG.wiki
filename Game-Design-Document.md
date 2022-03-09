@@ -91,8 +91,8 @@ In battle the speed is crucial to start attacking, the one with the highest spee
 
 **Merchants:**
 - Blacksmith - Weapons and Armor
-- **Granjero - --------??**                      
-- Boticario - Heals and potions
+- Granjero - Food and water (_speed & power_)
+- Boticario - Heals and potions (_health & mana_)
 
 **Enemies:**
 - Goblins and other fantasy enemies
