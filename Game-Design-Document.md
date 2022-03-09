@@ -104,4 +104,35 @@ In battle the speed is crucial to start attacking, the one with the highest spee
 **Others:**
 - Villagers
 
+## Items
+
+**Weapons:** 
+
+Each character will have an initial weapon, given by Renato. The player can buy better weapons for the characters in the blacksmith shop. 
+
+- Basic Staff (Fernan)
+- Basic Dagger (Igor)
+- Basic Rod (Gera)
+- Basic Sword and Basic Shield ???     
+
+**Armor:**    
+
+Each character has an armor set composed of four?? pieces. The player can buy better armor pieces for the characters in the blacksmith shop.
+
+- Helmet
+- Chestplate
+- Trousers
+- Boots ??
+                         
+**Potions:**
+
+- Heal potion
+- Mana potion 
+
+**Others:**
+
+Currency: Gold                   
+
+Food: 
+
 
