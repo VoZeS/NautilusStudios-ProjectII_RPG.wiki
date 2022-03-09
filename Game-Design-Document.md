@@ -26,4 +26,9 @@ Nowadays, Renato is known as the most furious templar leader the world has ever 
 
 * **Ending:** With _cutscenes_, it is explained the final plot-twist, where the player will know Renato's hidden intentions and how he lock down the protagonists.
 
-## Gameplay
+# Gameplay
+The main objective of the game is to take revenge on Theseion, who caused the death of Fernan's family.
+
+* Shot-term objectives: explore, find usefull gear, kill a few templars.
+* Mid-term objectives: become stronger and find Theseion location.
+* Long-term objectives: Challenge and beat Theseion.
