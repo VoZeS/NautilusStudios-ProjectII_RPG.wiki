@@ -19,24 +19,20 @@
 [<< Return Home](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki)
 
 # Game's Concept
-_Imperial Fall_ is a RPG videogame setted in the witch hunt period. Navegate in an open-world controlling 4 friends in search of revenge, battle against templars and dragons by a Turn-Based-Combat and use all type of different habilities unlocked while progressing in the videogame during its 15-30 min of duration.
+_Imperial Fall_ is an RPG videogame set in the witch hunt period. Navigate in an open-world controlling 4 friends in search of revenge, battle against templars and dragons by a Turn-Based-Combat and use all types of different skills unlocked while progressing in the videogame during its 15-30 min of duration.
 
 # Story Overview
-As said before, our videogame is located in the witch hunt period, in the mediaval age, in 1600. That is the year when Fernan's family are burned alive by the ruling templars for witchcraft suspicion in the town's plaza. Since that moment, the sorcerer sweared vengeance upon the templar's lider, Theseion. But this Fernan could not accomplish this revenge alone, so he went to his friends: Gera, the Healer; Asteriol, the Giant and Igol, the Astute. These friends will be leaded by Renato, the Wise One, their mentor during their tale, who will teach them all basics to end with Theseion's power.
+The videogame is located in the witch hunt period, in the medieval age, in 1600. That is the year when Fernan's family is burned alive by the ruling templars for witchcraft suspicion in the town's plaza. Since that moment, the sorcerer swore vengeance upon the templar's leader, Theseion. But this Fernan could not accomplish this revenge alone, so he went to his friends: Gera, the Healer; Asteriol, the Giant, and Igol, the Astute. These friends will be led by Renato, the Wise One, their mentor during their tale, who will teach them all basics to end with Theseion's power.
 
-The protagonists should defeat two of Theseion's best warriors to locate him. They will have to explore the town where all began, the forest where few templars threat hicks, a battle field where a parallel war has destroyed the sorounding area and a dangerous dungeon where important templars are hidden in order to reach Theseion resting in his castle.
-
-Once Fernan, Gera, Asteriol and Igol find Theseion and finish him, their vengeance is satisfied. But a what cost. Renato shows in front of them, ephorious for their success. Although they all wanted the same thing (Theseion's death), they had different purpose. Renato, at that moment known as Theseion's brother, wanted his throne and power a long time ago, but he was not powerfull enough. He used the protagonists anger to overthrow his brother and rule above anyone. Realising their power, he locked they down and nullify all their habilities. 
-
-Nowadays, Renato is known as the most furious templar leader the world has ever known. 
+The protagonists should defeat two of Theseion's best warriors to locate him. They will have to explore the town where it all began, the forest where few templars threaten hicks, a battlefield where a parallel war has destroyed the surrounding area, and a dangerous dungeon where important templars are hidden in order to reach Theseion resting in his castle.
 
 ## Structure
 
 * **Introduction:** With _cutscenes_, it is explained Fernan's family death, the recruit of his friends and how they meet Renato.
 
-* **GamePlay:** The GamePlay starts in the middle of the town's square, where the previous _cutscenes_ ended. The player will go through the town, the forest, the battle field, the dungeon and Theseion's castle (in that order) in-game in order to progress and complete his objective. The player will not be able to arrive at the next area without having completed the previous one. A natural barrier will cut the way across until he can pass.
+* **GamePlay:** The GamePlay starts in the middle of the town's square, where the previous _cutscenes_ ended. The player will go through the town, the forest, the battlefield, the dungeon and Theseion's castle (in that order) in-game to progress and complete his objective. The player will not be able to arrive at the next area without having completed the previous one. A natural barrier will cut the way across until he can pass.
 
-* **Ending:** With _cutscenes_, it is explained the final plot-twist, where the player will know Renato's hidden intentions and how he lock down the protagonists.
+* **Ending:** With _cutscenes_, it is explained the final plot twist, where the player will know Renato's hidden intentions and how he locks down the protagonists.
 
 # Core Game Pillars
 * **4 Unique Characters:** Control 4 unique characters, with distinguished weapons and stats. The Sorcerer, the Healer, the Assassin and the Tank; name a better team _--hint: you can't_.
@@ -45,7 +41,33 @@ Nowadays, Renato is known as the most furious templar leader the world has ever 
 
 * **Puzzles:** Break your head with mind puzzles to reach your goal.
 
-* **Hability trees:** Customize your character's habilities by earning _habilities' books_ and decide which unique hability to learn for power-up your characters.
+* **Ability trees:** Customize your character's abilities by earning _habilities' books_ and decide which unique ability to learn for power-up your characters.
+
+# Game Flow
+
+### **Initial Phase**
+Every mission starts at Renato's house, in the village. The player is given the main objective of the mission
+
+From here, the player can perform different actions:
+
+Go straight to the objective and defeat the villains.
+Talk and exchange with the people in the town to be prepared for the combat.
+Go out and explore, defeat monsters to get gold and buy better equipment and weapons.
+
+
+### **Combat**
+Once the player has reached the detection area of the enemy, the battle will start. The player can perform the following actions:
+
+- Attack: The player can choose between a selection of different abilities. Not all of them are offensive, some characters can heal and give boosts to the other characters.
+
+- Use an item: If the player has an item in the inventory, he can use it in the selected character.
+
+- Run away: the player can come back later with better equipment, better weapons, and more items. 
+
+The player wins once all the enemies are defeated.
+
+### **End of the mission**
+In order to end the mission, the player has to return to Renato's house.
 
 # Gameplay
 ## Objectives
