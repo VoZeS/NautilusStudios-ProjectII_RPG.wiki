@@ -13,11 +13,14 @@ Our reference in terms of audio is based above all on games like Final Fantasy i
 # Implementation
 
 * **Layer 0:** Here we will introduce all the background music, as well as the menu, gameplay, combat and credits.
-* **Layer 1:**
-* **Layer 2:**
-* **Layer 3:**
+* **Layer 1:** All the sounds of the user interface, at a low volume because they are not as relevant to the player.
+* **Layer 2:** 
+* **Layer 3:** This layer is only to implement the sounds of the dialogue and some that help the player to know which direction to go.
 
 # Samples
+
+_All these files are susceptible to changes during the development of the video game._
+
 ## Music
 
 Menu theme -
@@ -41,7 +44,9 @@ All units will have sounds when moving, spawning and attacking, whether friendly
 
 ## Dialogue
 
-When a dialog opens, there will be a sound as the letters appear, and another sound when the dialog closes.
+When a dialogue is opened, a sound will be played simulating the character speaking while the letters appear.
+
+Dial 
 
 # Technical Guidelines
 
