@@ -35,7 +35,7 @@ Combat theme - To be determinated
 Boss Theme - To be determinated
 * Replaces the combat music when the player fights the boss.
 
-Credits Theme - ![Passage Of Time](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/Music/credits.ogg)
+Credits Theme - [Passage Of Time](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/Music/credits.ogg)
 * It will sound when the credits are selected. 
 
 ## Units
