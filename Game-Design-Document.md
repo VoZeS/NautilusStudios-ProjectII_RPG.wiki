@@ -4,6 +4,7 @@
    * [Story Overview](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#story-overview)
       * [Structure](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#structure)
    * [Core Game Pillars](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#core-game-pillars)
+   * [Game Flow](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#game-flow)
    * [Gameplay](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#gameplay)
       * [Objectives](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#objectives)
       * [Win/Lose Condition](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#winlose-condition)
