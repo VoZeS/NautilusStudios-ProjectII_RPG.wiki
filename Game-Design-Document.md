@@ -42,7 +42,7 @@ The protagonists should defeat two of Theseion's best warriors to locate him. Th
 
 * **Puzzles:** Break your head with mind puzzles to reach your goal.
 
-* **Ability trees:** Customize your character's abilities by earning _habilities' books_ and decide which unique ability to learn for power-up your characters.
+* **Ability trees:** Customize your character's abilities by earning _abilities' books_ and decide which unique ability to learn for power-up your characters.
 
 # Game Flow
 
