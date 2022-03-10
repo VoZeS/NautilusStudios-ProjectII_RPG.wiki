@@ -61,11 +61,11 @@ Go out and explore, defeat monsters to get gold and buy better equipment and wea
 ### **Combat**
 Once the player has reached the detection area of the enemy, the battle will start. The player can perform the following actions:
 
-- Attack: The player can choose between a selection of different abilities. Not all of them are offensive, some characters can heal and give boosts to the other characters.
+- **Attack:** The player can choose between a selection of different abilities. Not all of them are offensive, some characters can heal and give boosts to the other characters.
 
-- Use an item: If the player has an item in the inventory, he can use it in the selected character.
+- **Use an item:** If the player has an item in the inventory, he can use it in the selected character.
 
-- Run away: the player can come back later with better equipment, better weapons, and more items. 
+- **Run away:** the player can come back later with better equipment, better weapons, and more items. 
 
 The player wins once all the enemies are defeated.
 
