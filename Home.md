@@ -3,7 +3,7 @@
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/LOGO-1.png)
 
 ## Imperial Fall
-_Insert Game Logo_
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/No%20background%20Game%20Logo.PNG)
 
 _Imperial Fall_ is a medieval videogame RPG with Turn-Based-Combat, set in the witch hunt period. In this game, you will revenge the death of Fernan's, the Wizard, family, with the help of his friends: Gera, the Healer; Asteriol, the Giant; and Igol, the Astute. Together, they will kill Theseion, the Templar's lider, and end with his fearsome command. Or at least they will try...
 
