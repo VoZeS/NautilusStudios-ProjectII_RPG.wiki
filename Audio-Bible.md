@@ -23,19 +23,19 @@ _All these files are susceptible to changes during the development of the video 
 
 ## Music
 
-Menu theme -
+Menu theme - ![Tranquil Fields (Eastern)](
 * It will sound while the player navigates through the menu.
 
-Gameplay Theme - 
+Gameplay Theme - ![Tavern Loop One](
 * Replace the menu music when the player starts playing.
 
-Combat theme -
+Combat theme - To be determinated
 * Will sound when the player enters combat.
 
-Boss Theme -
+Boss Theme - To be determinated
 * Replaces the combat music when the player fights the boss.
 
-Credits Theme -
+Credits Theme - ![Passage Of Time](
 * It will sound when the credits are selected. 
 
 ## Units
@@ -50,4 +50,4 @@ Dial
 
 # Technical Guidelines
 
-The audio file formats that we will use will be .wav or .ogg depending on whether they are sound effects or music. The main program that we will use in the case of retouching some audio will be Audacity.
+The audio file formats that we will use will be .wav for fx and .ogg for music. The main program that we will use in the case of retouching some audio will be Audacity.
