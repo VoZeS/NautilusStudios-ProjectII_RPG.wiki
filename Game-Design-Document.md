@@ -44,6 +44,8 @@ The protagonists should defeat two of Theseion's best warriors to locate him. Th
 
 * **Ability trees:** Customize your character's abilities by earning _abilities' books_ and decide which unique ability to learn for power-up your characters.
 
+![Game Pillars Diagram](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/game_pillars_diagram.png)
+
 # Game Flow
 
 ### **Initial Phase**
