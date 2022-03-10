@@ -23,7 +23,7 @@ _All these files are susceptible to changes during the development of the video 
 
 ## Music
 
-Menu theme - [Tranquil Fields (Eastern)]!(https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/Music/menu.ogg)
+Menu theme - [Tranquil Fields (Eastern)](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/Music/menu.ogg)
 * It will sound while the player navigates through the menu.
 
 Gameplay Theme - ![Tavern Loop One](
