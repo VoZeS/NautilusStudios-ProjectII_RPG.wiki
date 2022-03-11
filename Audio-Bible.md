@@ -47,9 +47,8 @@ All units will have sounds when moving, spawning and attacking, whether friendly
 When a dialogue is opened, a sound will be played simulating the character speaking while the letters appear.
 
 [Blip sound 1](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/blip1.wav)
-[Blip sound 2](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/blip2.wav)
 
-Dial 
+[Blip sound 2](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/blip2.wav)
 
 # Technical Guidelines
 
