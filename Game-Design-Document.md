@@ -111,7 +111,7 @@ In battle the speed is crucial to start attacking, the one with the highest spee
 
 ## STATS
 
-#Character, weapon and armor statistics:
+### Character, weapon and armor statistics:
 
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Character_Stats.PNG)
 
