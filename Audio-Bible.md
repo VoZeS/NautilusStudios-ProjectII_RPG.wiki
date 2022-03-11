@@ -40,7 +40,23 @@ Credits Theme - [Passage Of Time](https://github.com/VoZeS/NautilusStudios-Proje
 
 ## Units
 
-All units will have sounds when moving, spawning and attacking, whether friendly or enemy. Also, controllable characters will have custom sounds when they perform a special attack/skill.
+All units will have sounds when moving, spawning and attacking, whether friendly or enemy. Also, controllable characters will have custom sounds when they perform a special attack/skill. 
+
+Here are some of the basic sounds that we will implement:
+
+* [Footsteps](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/footsteps.wav)
+
+* [New Mission](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/new_mission.wav)
+
+* [Reward](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/reward.wav)
+
+* [Sword hit](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/sword_hit.wav)
+
+* [Sword kill](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/sword_kill.wav)
+
+* [Sword miss](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/sword_miss.wav)
+
+* [Fireball](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/wizard_fireball.wav)
 
 ## Dialogue
 
