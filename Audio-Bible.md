@@ -14,7 +14,7 @@ Our reference in terms of audio is based above all on games like Final Fantasy i
 
 * **Layer 0:** Here we will introduce all the background music, as well as the menu, gameplay, combat and credits.
 * **Layer 1:** All the sounds of the user interface, at a low volume because they are not as relevant to the player.
-* **Layer 2:** 
+* **Layer 2:** This layer is for the sounds of the protagonists and enemies, they will be at a higher volume than the previous layer.
 * **Layer 3:** This layer is only to implement the sounds of the dialogue and some that help the player to know which direction to go.
 
 # Samples
