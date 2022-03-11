@@ -58,6 +58,15 @@ Here are some of the basic sounds that we will implement:
 
 * [Fireball](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/wizard_fireball.wav)
 
+## UI
+
+[Menu switch](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/menu_switch.wav)
+* When the player navigates through the menu and selects the different options. 
+
+[Menu enter](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/menu_enter.wav)
+* When the player scrolls through the menu and presses enter on an option.
+
+
 ## Dialogue
 
 When a dialogue is opened, a sound will be played simulating the character speaking while the letters appear.
