@@ -109,6 +109,8 @@ There are lots of different abilities: defensive, agresive, of control and suppo
 ## Combat
 In battle the speed is crucial to start attacking, the one with the highest speed will start the combat. All the skills consume mana, if the character don't have enough mana he can use his turn restoring the half of his maximum mana. If characters HP reach zero, the entity will die and can't attack again unless he was revived. The team that get rid of the enemies win the battle, in case the player is the winner he is rewarded.
 
+## STATS
+
 # Hablility tree
 ![Game Pillars Diagram](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/mago_htree.png)
 
