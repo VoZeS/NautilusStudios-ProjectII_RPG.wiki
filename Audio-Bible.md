@@ -7,6 +7,10 @@
    * [References](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#References)
    * [Implementation](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#Implementation)
    * [Samples](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#Samples)
+      * [Music](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#Music)
+      * [Units](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#Units)
+      * [UI](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#UI)
+      * [Dialogue](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#Dialogue)
    * [Technical Guidelines](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#Technical-Guidelines)
 
 [<< Return Home](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki)
