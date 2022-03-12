@@ -1,5 +1,10 @@
 # Description
 
+All the sounds we use will be medieval/fantasy themed, the aspects where it will change will be in the combat theme, which will be more chaotic so that the player can enjoy more of the frenzy of battle.
+
+
+We also consider that the audio in a video game is an essential part since it can be used in many ways, so we will try to make the player notice that the music and sounds are "telling" him something as he progresses.
+
 ## Sound
 
 ## Music
