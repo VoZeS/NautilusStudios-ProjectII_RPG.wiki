@@ -1,12 +1,12 @@
 ## Index
 
-* [Production Plan](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan)
-   * [General Calendar](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#general-calendar)
-   * [Milestones]( https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#milestones)
-   * [Sprints](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#sprints)
-   * [Gantt Chart](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#gantt-chart)
-   * [Risk & Contingency List](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#risk-and-contingency-list)
-   * [Budget](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#budget)
+* [Audio Bible](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible)
+   * [Description](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#Description) 
+   
+   * [References](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#References)
+   * [Implementation](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#Implementation)
+   * [Samples](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#Samples)
+   * [Technical Guidelines](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#Technical-Guidelines)
 
 [<< Return Home](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki)
 
