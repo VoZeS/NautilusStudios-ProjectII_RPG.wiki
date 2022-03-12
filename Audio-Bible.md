@@ -25,8 +25,6 @@ The sounds will be present throughout the game and will be of great importance s
 
 The music will accompany the player in each room of the game, whether in the menu, gameplay, combat or even in the credits. It will help the player enter the game universe and manage their emotions while playing.
 
-[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#index)
-
 # References
 
 Our reference in terms of audio is based above all on games like Final Fantasy in which its theme is medieval/fantasy rpg. With quiet music in the background and something more chaotic when we enter a fight.
