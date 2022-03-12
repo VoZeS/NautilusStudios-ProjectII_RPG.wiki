@@ -25,13 +25,13 @@ The sounds will be present throughout the game and will be of great importance s
 
 The music will accompany the player in each room of the game, whether in the menu, gameplay, combat or even in the credits. It will help the player enter the game universe and manage their emotions while playing.
 
-[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
+[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#index)
 
 # References
 
 Our reference in terms of audio is based above all on games like Final Fantasy in which its theme is medieval/fantasy rpg. With quiet music in the background and something more chaotic when we enter a fight.
 
-[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
+[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#index)
 
 # Implementation
 
@@ -40,7 +40,7 @@ Our reference in terms of audio is based above all on games like Final Fantasy i
 * **Layer 2:** This layer is for the sounds of the protagonists and enemies, they will be at a higher volume than the previous layer.
 * **Layer 3:** This layer is only to implement the sounds of the dialogue and some that help the player to know which direction to go.
 
-[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
+[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#index)
 
 # Samples
 
@@ -63,7 +63,7 @@ Boss Theme - To be determinated
 Credits Theme - [Passage Of Time](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/Music/credits.ogg)
 * It will sound when the credits are selected. 
 
-[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
+[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#index)
 
 ## Units
 
@@ -85,7 +85,7 @@ Here are some of the basic sounds that we will implement:
 
 * [Fireball](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/wizard_fireball.wav)
 
-[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
+[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#index)
 
 ## UI
 
@@ -95,7 +95,7 @@ Here are some of the basic sounds that we will implement:
 [Menu enter](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/menu_enter.wav)
 * When the player scrolls through the menu and presses enter on an option.
 
-[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
+[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#index)
 
 ## Dialogue
 
@@ -105,10 +105,10 @@ When a dialogue is opened, a sound will be played simulating the character speak
 
 [Blip sound 2](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/blip2.wav)
 
-[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
+[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#index)
 
 # Technical Guidelines
 
 The audio file formats that we will use will be .wav for fx and .ogg for music. The main program that we will use in the case of retouching some audio will be Audacity.
 
-[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
+[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#index)
