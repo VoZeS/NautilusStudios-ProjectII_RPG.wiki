@@ -1,3 +1,16 @@
+## Index
+
+* [Production Plan](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan)
+   * [General Calendar](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#general-calendar)
+   * [Milestones]( https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#milestones)
+   * [Sprints](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#sprints)
+   * [Gantt Chart](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#gantt-chart)
+   * [Risk & Contingency List](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#risk-and-contingency-list)
+   * [Budget](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#budget)
+
+[<< Return Home](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki)
+
+
 # Description
 
 All the sounds we use will be medieval/fantasy themed, the aspects where it will change will be in the combat theme, which will be more chaotic so that the player can enjoy more of the frenzy of battle.
@@ -12,9 +25,13 @@ The sounds will be present throughout the game and will be of great importance s
 
 The music will accompany the player in each room of the game, whether in the menu, gameplay, combat or even in the credits. It will help the player enter the game universe and manage their emotions while playing.
 
+[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
+
 # References
 
 Our reference in terms of audio is based above all on games like Final Fantasy in which its theme is medieval/fantasy rpg. With quiet music in the background and something more chaotic when we enter a fight.
+
+[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
 
 # Implementation
 
@@ -22,6 +39,8 @@ Our reference in terms of audio is based above all on games like Final Fantasy i
 * **Layer 1:** All the sounds of the user interface, at a low volume because they are not as relevant to the player.
 * **Layer 2:** This layer is for the sounds of the protagonists and enemies, they will be at a higher volume than the previous layer.
 * **Layer 3:** This layer is only to implement the sounds of the dialogue and some that help the player to know which direction to go.
+
+[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
 
 # Samples
 
@@ -44,6 +63,8 @@ Boss Theme - To be determinated
 Credits Theme - [Passage Of Time](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/Music/credits.ogg)
 * It will sound when the credits are selected. 
 
+[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
+
 ## Units
 
 All units will have sounds when moving, spawning and attacking, whether friendly or enemy. Also, controllable characters will have custom sounds when they perform a special attack/skill. 
@@ -64,6 +85,8 @@ Here are some of the basic sounds that we will implement:
 
 * [Fireball](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/wizard_fireball.wav)
 
+[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
+
 ## UI
 
 [Menu switch](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/menu_switch.wav)
@@ -72,6 +95,7 @@ Here are some of the basic sounds that we will implement:
 [Menu enter](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/menu_enter.wav)
 * When the player scrolls through the menu and presses enter on an option.
 
+[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
 
 ## Dialogue
 
@@ -81,6 +105,10 @@ When a dialogue is opened, a sound will be played simulating the character speak
 
 [Blip sound 2](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/blip2.wav)
 
+[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
+
 # Technical Guidelines
 
 The audio file formats that we will use will be .wav for fx and .ogg for music. The main program that we will use in the case of retouching some audio will be Audacity.
+
+[↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Production-Plan#index)
