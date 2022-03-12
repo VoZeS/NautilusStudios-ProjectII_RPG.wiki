@@ -187,4 +187,24 @@ Currency: Gold
 
 Food: 
 
+## CONTROLS 
+
+* E - Interact 
+
+* I - Inventory 
+
+* M - Map
+
+* W - Up
+
+* A - Left
+
+* S - Down
+
+* D - Right
+
+* 1234 / MOUSE / CONTROLLER - Option Chose 
+
+* SPACE - Skip
+
 
