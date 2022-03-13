@@ -121,13 +121,13 @@ Our team designed an open map with 5 different zones ready to hold the game hist
 
 
 ### Zone 4: Dungeon and puzzle
-
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/dungeon.png)
 
 ### Zone 5: Castle and puzzle
 
 
 ### Forest puzzle
-
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/puzzle1.png)
 
 
 ## Inventory
