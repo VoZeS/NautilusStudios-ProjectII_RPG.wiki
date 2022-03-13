@@ -127,7 +127,7 @@ Our team designed an open map with 5 different zones ready to hold the game hist
 
 
 ### Forest puzzle
-![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/puzzle1.png)
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/puzzle1forest.png)
 
 
 ## Inventory
