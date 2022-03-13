@@ -8,7 +8,7 @@
 
 ### 5 - [GUI Design Document](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/GUI-Design-Document)
 
-### 6 - [Art Bible]()
+### 6 - [Art Bible](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Art-Bible)
 
 ### 7 - [Audio Bible](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible)
 
