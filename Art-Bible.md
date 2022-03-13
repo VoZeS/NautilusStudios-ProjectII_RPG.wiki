@@ -8,7 +8,7 @@
       * [Village](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Art-bible#village)
       * [Forest](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Art-bible#forest)
    * [Camera](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Art-bible#camera)
-   * [Technical Guidelines(https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Art-bible#technical-guidelines)
+   * [Technical Guidelines](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Art-bible#technical-guidelines)
       * [Exporting](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Art-bible#exporting)
       * [Tools](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Art-bible#tools)
 
@@ -30,29 +30,30 @@ The art style of our game is based on faux 3D pixel art. We decided to use this 
 In order to fit the main characters of the story into the world we decided to make them in pixelart as well. With this art style we can differentiate the different aesthetics that our protagonists have according to their play style. Each one has his favourite weapon and each weapon has its own skills and animations.
 
 ## Protagonists
-![Wizard Spritesheet](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Mago.png)
 
 * **Wizard**
 
 He is the first character we are introduced to in the story. We wanted to give him the atmosphere of a wise old man so that the user becomes more familiar with him and can put himself in context just by looking at the sprite. He carries a walking stick with him at all times.
 
-![Tank spritesheet](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Tanque.png)
+![Wizard Spritesheet](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Mago.png)
 
 * **Tank**
 
 This character was a warrior of honour in the battles of the Middle Ages and because of that he is a stout character with a lot of strength in his arms to be able to use all kinds of heavy weapons such as axes or maces.
 
-![Healer spritesheet](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Healer.png)
+![Tank spritesheet](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Tanque.png)
 
 * **Healer**
 
 We are presented with a brave and powerful woman with a thirst for victory. This character helps her fellow soldiers by supplying them with energy and health in the midst of the battlefield, thus healing their wounds. She carries with her a magic wand that is responsible for making spells work.
 
-![Assassin spritesheet](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Asesino.png)
+![Healer spritesheet](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Healer.png)
 
 * **Assassin**
 
 The bloodthirsty terror of the enemies of the people. This character has more than 450 kills on the battlefield and is even more bloodthirsty. He shows no mercy and will annihilate anyone who stands in his way. He is a descendant of a family of elves, which gives him different swords and daggers for his fight against the impure.
+
+![Assassin spritesheet](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Asesino.png)
 
 # Level of detail
 
