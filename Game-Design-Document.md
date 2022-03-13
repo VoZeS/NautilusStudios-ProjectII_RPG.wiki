@@ -10,6 +10,7 @@
       * [Win/Lose Condition](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#winlose-condition)
       * [Gameplay system and missions](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#gameplay-system-and-missions)
       * [Exploration](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#exploration)
+      * [Map and puzzles](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#map-and-puzzles)
       * [Inventory](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#inventory)
       * [Combat](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#combat)
    * [Elements/Features](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#elementsfeatures)
@@ -106,6 +107,28 @@ Our main characters can find resourses to improve their equipment or to buy thin
 Resourses are shared between the four characters as theplayer plays like a single entity.
 
 Gold (game currency) is used to buy certain objects to varius vendors or to upgrade the gear.
+
+## Map and puzzles
+Our team designed an open map with 5 different zones ready to hold the game history and also get explored by the player. There are also 3 puzzles around the map that must be done by the player to continue the main history.
+
+###Zone 1: City
+
+
+###Zone 2: Forest
+
+
+###Zone 3: Battlefield
+
+
+###Zone 4: Dungeon and puzzle
+
+
+###Zone 5: Castle and puzzle
+
+
+###Forest puzzle
+
+
 
 ## Inventory
 Each character can wear **helmet**, **chestplate**, **trousers** and a **weapon**. All pieces can be upgraded or remplaced by others. Characters uses a different set of gear, so you can't switch them between characters.
