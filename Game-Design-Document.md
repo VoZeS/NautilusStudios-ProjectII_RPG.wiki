@@ -115,16 +115,16 @@ Our team designed an open map with 5 different zones ready to hold the game hist
 
 
 ### Zone 2: Forest
-
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/forest.png)
 
 ### Zone 3: Battlefield
-
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/battlefield.png)
 
 ### Zone 4: Dungeon and puzzle
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/dungeon.png)
 
 ### Zone 5: Castle and puzzle
-
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/castle.png)
 
 ### Forest puzzle
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/puzzle1forest.png)
