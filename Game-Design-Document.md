@@ -119,10 +119,14 @@ Our team designed an open map with 5 different zones ready to hold the game hist
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/battlefield.png)
 ### Zone 4: Dungeon and puzzle
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/dungeon.png)
+Solution:
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/dungeon_solution.png)
 ### Zone 5: Castle and puzzle
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/castle.png)
 ### Forest puzzle
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/puzzle1forest.png)
+Solution:
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/puzzle1forest_solution.png)
 
 ## Inventory
 Each character can wear **helmet**, **chestplate**, **trousers** and a **weapon**. All pieces can be upgraded or remplaced by others. Characters uses a different set of gear, so you can't switch them between characters.
