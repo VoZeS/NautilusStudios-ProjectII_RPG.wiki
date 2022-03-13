@@ -111,22 +111,22 @@ Gold (game currency) is used to buy certain objects to varius vendors or to upgr
 ## Map and puzzles
 Our team designed an open map with 5 different zones ready to hold the game history and also get explored by the player. There are also 3 puzzles around the map that must be done by the player to continue the main history.
 
-###Zone 1: City
+### Zone 1: City
 
 
-###Zone 2: Forest
+### Zone 2: Forest
 
 
-###Zone 3: Battlefield
+### Zone 3: Battlefield
 
 
-###Zone 4: Dungeon and puzzle
+### Zone 4: Dungeon and puzzle
 
 
-###Zone 5: Castle and puzzle
+### Zone 5: Castle and puzzle
 
 
-###Forest puzzle
+### Forest puzzle
 
 
 
