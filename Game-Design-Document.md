@@ -8,7 +8,7 @@
    * [Gameplay](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#gameplay)
       * [Objectives](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#objectives)
       * [Win/Lose Condition](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#winlose-condition)
-      * [Gameplay system](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#gameplay-system)
+      * [Gameplay system and missions](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#gameplay-system-and-missions)
       * [Exploration](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#exploration)
       * [Inventory](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#inventory)
       * [Combat](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#combat)
@@ -86,8 +86,19 @@ In order to complete all these objectives, the player will have to use the teamw
 If the squad loose a combat, the game is over. But you can keep trying the battle or choose to explore to become stronger.
 If Theseion falls, the win is achieved.
 
-## Gameplay system
-The game is based on level up and build your own style (RPG), and in exploracion (adventure).
+## Gameplay system and missions
+The game is based on level up and build your own style (RPG), and in exploracion (adventure). It also contains 5 history missions that will make player feel a lot of emotions:
+
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/mission1.png)
+
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/mission2.png)
+
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/mission3.png)
+
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/mission4.png)
+
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/mission5.png)
+
 
 ## Exploration
 Our main characters can find resourses to improve their equipment or to buy things. That resourses are hidden in the map and also can be obtained by beating enemies. The game allows the player to enter in houses to seach for it. Beat powerfull enemies give better reward than others and help to grow faster, risk-reward system. The game have hidden puzzles that requires the player to use their mind.
