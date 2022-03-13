@@ -112,23 +112,17 @@ Gold (game currency) is used to buy certain objects to varius vendors or to upgr
 Our team designed an open map with 5 different zones ready to hold the game history and also get explored by the player. There are also 3 puzzles around the map that must be done by the player to continue the main history.
 
 ### Zone 1: City
-
-
+![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/city.png)
 ### Zone 2: Forest
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/forest.png)
-
 ### Zone 3: Battlefield
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/battlefield.png)
-
 ### Zone 4: Dungeon and puzzle
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/dungeon.png)
-
 ### Zone 5: Castle and puzzle
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/castle.png)
-
 ### Forest puzzle
 ![](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/puzzle1forest.png)
-
 
 ## Inventory
 Each character can wear **helmet**, **chestplate**, **trousers** and a **weapon**. All pieces can be upgraded or remplaced by others. Characters uses a different set of gear, so you can't switch them between characters.
