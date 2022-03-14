@@ -42,7 +42,7 @@ Milestones of major updates:
 
 ***
 
-### Vertical Slice (April 20)
+### Vertical Slice (April 17)
 
  -Sprites/Animations
 
