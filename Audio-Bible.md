@@ -88,6 +88,8 @@ Here are some of the basic sounds that we will implement:
 
 * [Fireball](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/wizard_fireball.wav)
 
+* [Lose](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/FX/lose.wav)
+
 [↑ Top of page](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Audio-Bible#index)
 
 ## UI
