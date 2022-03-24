@@ -60,7 +60,7 @@ Gameplay Theme - [Tavern Loop One](https://github.com/VoZeS/NautilusStudios-Proj
 Combat theme - To be determinated
 * Will sound when the player enters combat.
 
-Boss Theme - To be determinated
+Boss Theme - [Lord Of The Riffs](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/Music/boss.ogg)
 * Replaces the combat music when the player fights the boss.
 
 Credits Theme - [Passage Of Time](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/Music/credits.ogg)
