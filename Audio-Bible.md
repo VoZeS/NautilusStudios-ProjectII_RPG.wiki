@@ -57,7 +57,7 @@ Menu theme - [Tranquil Fields (Eastern)](https://github.com/VoZeS/NautilusStudio
 Gameplay Theme - [Tavern Loop One](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/Music/gameplay.ogg)
 * Replace the menu music when the player starts playing.
 
-Combat theme - [Into Battle]
+Combat theme - [Into Battle](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/Music/combat.ogg)
 * Will sound when the player enters combat.
 
 Boss Theme - [Lord Of The Riffs](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/Music/boss.ogg)
