@@ -31,11 +31,12 @@ The art style of our game is based on faux 3D pixel art. We decided to use this 
 We have been investigating details in the gameplay of other titles related to the subject proposed in the course and we have compiled some of those mechanics that make the game more interesting and visually entertaining. Below we present some of these mechanics chosen to improve our project:
 
 
-## Camera Style
-We were debating about what type of camera to implement within our game as this would make a huge difference within the gameplay. Among all the proposals given we finally chose a camera with a swooping shot, which we can find in successful Nintendo games like Pokemon or Inazuma Eleven.
+## Exploration Style
 
-![Inazuma Camera](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Inazuma_Eleven3.png)
-![Pokemon Camera]()
+For the mobility of the gameplay when exploring we also looked at Pokemon and Inazuma Eleven titles as we decided to implement companions that will help us in our adventure. These companions will follow us wherever we go, even in the most difficult and impossible battles.
+
+![Pokemon Acompañantes](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/PokemonAcompa%C3%B1ante.png)
+![Inazuma Acompañantes](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Inazuma%20acompa%C3%B1ante.png)
 
 
 
@@ -90,6 +91,11 @@ In this global battle environment we find the emergence of guerrillas who are in
 In this title we can find a very common camera style in RPG games known as false isometric. This type of camera we can appreciate that it is not made to be able to visualize an isometric map but joining the type of art of the map together with the camera we can find this optical effect that makes the player believe that he is in a 3d world when he is really in a 2d world with a 2d camera. In the video game industry we can find clear examples of this type of combination, for example the famous Pokémon saga.
 
 ![Camera view](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/pokemon_reference.png)
+
+We were debating about what type of camera to implement within our game as this would make a huge difference within the gameplay. Among all the proposals given we finally chose a camera with a swooping shot, which we can find in successful Nintendo games like Pokemon or Inazuma Eleven.
+
+![Inazuma Camera](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Inazuma_Eleven5.png)
+![Pokemon Camera](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Pokemon2.png)
 
 # Technical guidelines
 
