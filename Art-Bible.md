@@ -2,6 +2,7 @@
 * [Art Bible](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Art-bible)
    * [Art Style](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Art-bible#art-style)
       * [Main Features](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Art-bible#main-features)
+   * [References](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Art-bible#references)
    * [Characters](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Art-bible#characters)
       * [Protagonists](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Art-bible#protagonists)
    * [Level of Detail](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Art-bible#level-of-detail)
@@ -24,6 +25,19 @@
 * Minimalist
 
 The art style of our game is based on faux 3D pixel art. We decided to use this art style because it is very visual to play and uses less processing resources. This allows the player to understand and enjoy the environment they are in without performance issues.
+
+# REFERENCES
+
+We have been investigating details in the gameplay of other titles related to the subject proposed in the course and we have compiled some of those mechanics that make the game more interesting and visually entertaining. Below we present some of these mechanics chosen to improve our project:
+
+
+## Camera Style
+We were debating about what type of camera to implement within our game as this would make a huge difference within the gameplay. Among all the proposals given we finally chose a camera with a swooping shot, which we can find in successful Nintendo games like Pokemon or Inazuma Eleven.
+
+![Inazuma Camera](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/wiki_images/Inazuma_Eleven3.png)
+![Pokemon Camera]()
+
+
 
 # CHARACTERS
 
