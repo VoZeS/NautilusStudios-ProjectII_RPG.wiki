@@ -168,11 +168,12 @@ In battle the speed is crucial to start attacking, the one with the highest spee
 
 - Renato, the Wise One
 
-**Enemies:**
+**Main Enemies:**
 - Theseion (Antagonist)
 - Drake (Theseion’s dragon)
 - Field Officer (MiniBoss)
 - General Admiral (MiniBoss)
+
 
 ## NPC's
 
@@ -182,8 +183,9 @@ In battle the speed is crucial to start attacking, the one with the highest spee
 - Pharmacist - Heals and potions (_health & mana_)
 
 **Enemies:**
-- Goblins and other fantasy enemies
 - Templars
+- Goblins
+- Healers
 
 **Others:**
 - Villagers
