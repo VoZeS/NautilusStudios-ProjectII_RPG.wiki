@@ -225,9 +225,7 @@ Food:
 
 * E - Interact 
 
-* I - Inventory 
-
-* M - Map
+* I - Inventory
 
 * W - Up
 
@@ -240,5 +238,7 @@ Food:
 * 1234 / MOUSE / CONTROLLER - Option Chose 
 
 * SPACE - Skip
+
+* C - toggle keyboard and mouse with controller
 
 
