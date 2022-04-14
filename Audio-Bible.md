@@ -57,11 +57,11 @@ Menu theme - [Tranquil Fields (Eastern)](https://github.com/VoZeS/NautilusStudio
 Zone 1 Theme - [Tavern Loop One](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/Music/gameplay.ogg)
 * Replace the menu music when the player starts playing.
 
-Zone 2 Theme - [Fairy Of The Forest](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Imperial_Fall/Output/Assets/audio/music/zone2.ogg)
+Battlefield Theme - [Fairy Of The Forest](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Imperial_Fall/Output/Assets/audio/music/zone2.ogg)
 
-Zone 3 Theme - [Might & Magic](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Imperial_Fall/Output/Assets/audio/music/zone3.ogg)
+Dungeon Theme - [Might & Magic](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Imperial_Fall/Output/Assets/audio/music/zone3.ogg)
 
-Zone 4 Theme -
+Forest Theme - [Enchanted Forest]
 
 Zone 5 Theme -
 
