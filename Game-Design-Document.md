@@ -17,6 +17,7 @@
       * [Characters](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#characters)
       * [NPC'S](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#npcs)
       * [Items](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#items)
+   * [Controls](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki/Game-Design-Document#controls)
 
 [<< Return Home](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/wiki)
 
@@ -240,5 +241,9 @@ Food:
 * SPACE - Skip
 
 * C - toggle keyboard and mouse with controller
+
+* F1 - Toggle fast combat
+
+* F10 - Godmode
 
 
