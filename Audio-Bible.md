@@ -57,17 +57,17 @@ Menu theme - [Tranquil Fields (Eastern)](https://github.com/VoZeS/NautilusStudio
 Town 1 Theme - [Tavern Loop One](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/Music/gameplay.ogg)
 * Replace the menu music when the player starts playing.
 
-Town 2 Theme - [Magic Tavern]
+Town 2 Theme - [Magic Tavern](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/develop/Imperial_Fall/Output/Assets/audio/music/town2.ogg)
 
 Battlefield Theme - [Fairy Of The Forest](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Imperial_Fall/Output/Assets/audio/music/zone2.ogg)
 
 Dungeon Theme - [Might & Magic](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Imperial_Fall/Output/Assets/audio/music/zone3.ogg)
 
-Forest Theme - [Enchanted Forest]
+Forest Theme - [Enchanted Forest](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/develop/Imperial_Fall/Output/Assets/audio/music/forest.ogg)
 
-Outside Castle Theme - [Celtic Atmosphere]
+Outside Castle Theme - [Celtic Atmosphere](https://github.com/VoZeS/NautilusStudiosProjectII_RPG/blob/develop/Imperial_Fall/Output/Assets/audio/music/outside_castle.ogg)
 
-Inside Castle Theme - [War Shout]
+Inside Castle Theme - [War Shout](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/develop/Imperial_Fall/Output/Assets/audio/music/inside_castle.ogg)
 
 Combat theme - [Into Battle](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/Music/combat.ogg)
 * Will sound when the player enters combat.
