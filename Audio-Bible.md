@@ -54,8 +54,10 @@ _All these files are susceptible to changes during the development of the video 
 Menu theme - [Tranquil Fields (Eastern)](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/Music/menu.ogg)
 * It will sound while the player navigates through the menu.
 
-Zone 1 Theme - [Tavern Loop One](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/Music/gameplay.ogg)
+Town 1 Theme - [Tavern Loop One](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/Music/gameplay.ogg)
 * Replace the menu music when the player starts playing.
+
+Town 2 Theme - [Magic Tavern]
 
 Battlefield Theme - [Fairy Of The Forest](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Imperial_Fall/Output/Assets/audio/music/zone2.ogg)
 
@@ -63,11 +65,9 @@ Dungeon Theme - [Might & Magic](https://github.com/VoZeS/NautilusStudios-Project
 
 Forest Theme - [Enchanted Forest]
 
-Zone 5 Theme -
+Outside Castle Theme - [Celtic Atmosphere]
 
-Zone 6 Theme -
- 
-Zone 7 Theme -
+Inside Castle Theme - [War Shout]
 
 Combat theme - [Into Battle](https://github.com/VoZeS/NautilusStudios-ProjectII_RPG/blob/main/Audio/Music/combat.ogg)
 * Will sound when the player enters combat.
